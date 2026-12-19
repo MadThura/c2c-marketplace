@@ -1,0 +1,8 @@
+resources/js/actions
+resources/js/routes
+resources/js/wayfinder
+resources/js/components/ui
+public
+vendor
+node_modules
+bootstrap/ssr
