@@ -2,18 +2,6 @@
 
 namespace App\Models;
 
-use App\Modules\Admin\Models\ModerationAction;
-use App\Modules\Admin\Models\UserRestriction;
-use App\Modules\Conversation\Models\Conversation;
-use App\Modules\Conversation\Models\Message;
-use App\Modules\Identity\Models\IdentityVerificationRecord;
-use App\Modules\Identity\Models\PhoneVerificationRecord;
-use App\Modules\Listing\Models\Listing;
-use App\Modules\Listing\Models\ListingFavorite;
-use App\Modules\Report\Models\ListingReport;
-use App\Modules\Report\Models\UserReport;
-use App\Modules\User\Enums\UserRole;
-use App\Modules\User\Models\UserProfile;
 use Database\Factories\UserFactory;
 use Illuminate\Contracts\Auth\MustVerifyEmail;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
@@ -27,6 +15,18 @@ use Illuminate\Support\Carbon;
 use Laravel\Fortify\Contracts\PasskeyUser;
 use Laravel\Fortify\PasskeyAuthenticatable;
 use Laravel\Fortify\TwoFactorAuthenticatable;
+use Modules\Admin\Models\ModerationAction;
+use Modules\Admin\Models\UserRestriction;
+use Modules\Conversations\Models\Conversation;
+use Modules\Conversations\Models\Message;
+use Modules\Identity\Models\IdentityVerificationRecord;
+use Modules\Identity\Models\PhoneVerificationRecord;
+use Modules\Listings\Models\Listing;
+use Modules\Listings\Models\ListingFavorite;
+use Modules\Reports\Models\ListingReport;
+use Modules\Reports\Models\UserReport;
+use Modules\Users\Enums\UserRole;
+use Modules\Users\Models\UserProfile;
 
 /**
  * @property int $id

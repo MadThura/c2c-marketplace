@@ -2,8 +2,8 @@
 
 namespace Database\Seeders;
 
-use App\Modules\Category\Models\Category;
 use Illuminate\Database\Seeder;
+use Modules\Categories\Models\Category;
 
 class CategorySeeder extends Seeder
 {

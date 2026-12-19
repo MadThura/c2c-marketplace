@@ -1,5 +1,5 @@
 import { Head, Link } from '@inertiajs/react';
-import CategoryController from '@/actions/App/Modules/Category/Http/Controllers/CategoryController';
+import CategoryController from '@/actions/Modules/Categories/Http/Controllers/CategoryController';
 import { CategoryForm, type CategoryParent } from '@/components/category-form';
 import Heading from '@/components/heading';
 import { Button } from '@/components/ui/button';

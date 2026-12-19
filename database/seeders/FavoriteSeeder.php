@@ -3,10 +3,10 @@
 namespace Database\Seeders;
 
 use App\Models\User;
-use App\Modules\Listing\Enums\ListingStatus;
-use App\Modules\Listing\Models\Listing;
-use App\Modules\Listing\Models\ListingFavorite;
 use Illuminate\Database\Seeder;
+use Modules\Listings\Enums\ListingStatus;
+use Modules\Listings\Models\Listing;
+use Modules\Listings\Models\ListingFavorite;
 
 class FavoriteSeeder extends Seeder
 {

@@ -3,9 +3,9 @@
 namespace Database\Factories;
 
 use App\Models\User;
-use App\Modules\Admin\Enums\RestrictionType;
-use App\Modules\Admin\Models\UserRestriction;
 use Illuminate\Database\Eloquent\Factories\Factory;
+use Modules\Admin\Enums\RestrictionType;
+use Modules\Admin\Models\UserRestriction;
 
 /**
  * @extends Factory<UserRestriction>

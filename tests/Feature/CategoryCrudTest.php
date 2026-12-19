@@ -1,9 +1,9 @@
 <?php
 
 use App\Models\User;
-use App\Modules\Category\Models\Category;
-use App\Modules\Listing\Models\Listing;
 use Inertia\Testing\AssertableInertia as Assert;
+use Modules\Categories\Models\Category;
+use Modules\Listings\Models\Listing;
 
 test('guests are redirected away from category management', function () {
     $this->get(route('admin.categories.index'))

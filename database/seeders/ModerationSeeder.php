@@ -3,17 +3,17 @@
 namespace Database\Seeders;
 
 use App\Models\User;
-use App\Modules\Admin\Enums\ModerationActionType;
-use App\Modules\Admin\Enums\RestrictionType;
-use App\Modules\Admin\Models\ModerationAction;
-use App\Modules\Admin\Models\UserRestriction;
-use App\Modules\Listing\Enums\ListingStatus;
-use App\Modules\Listing\Models\Listing;
-use App\Modules\Report\Enums\ReportReason;
-use App\Modules\Report\Enums\ReportStatus;
-use App\Modules\Report\Models\ListingReport;
-use App\Modules\Report\Models\UserReport;
 use Illuminate\Database\Seeder;
+use Modules\Admin\Enums\ModerationActionType;
+use Modules\Admin\Enums\RestrictionType;
+use Modules\Admin\Models\ModerationAction;
+use Modules\Admin\Models\UserRestriction;
+use Modules\Listings\Enums\ListingStatus;
+use Modules\Listings\Models\Listing;
+use Modules\Reports\Enums\ReportReason;
+use Modules\Reports\Enums\ReportStatus;
+use Modules\Reports\Models\ListingReport;
+use Modules\Reports\Models\UserReport;
 
 class ModerationSeeder extends Seeder
 {

@@ -2,14 +2,11 @@
 
 namespace App\Providers;
 
-use App\Modules\Category\Models\Category;
-use App\Modules\Category\Policies\CategoryPolicy;
 use Carbon\CarbonImmutable;
 use Illuminate\Foundation\Events\DiagnosingHealth;
 use Illuminate\Support\Facades\Date;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Event;
-use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Validation\Rules\Password;
 
@@ -30,8 +27,6 @@ class AppServiceProvider extends ServiceProvider
     {
         $this->configureDefaults();
         $this->configureHealthChecks();
-
-        Gate::policy(Category::class, CategoryPolicy::class);
     }
 
     /**

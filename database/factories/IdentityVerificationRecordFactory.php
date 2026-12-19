@@ -3,10 +3,10 @@
 namespace Database\Factories;
 
 use App\Models\User;
-use App\Modules\Identity\Enums\IdentityDocumentType;
-use App\Modules\Identity\Enums\VerificationStatus;
-use App\Modules\Identity\Models\IdentityVerificationRecord;
 use Illuminate\Database\Eloquent\Factories\Factory;
+use Modules\Identity\Enums\IdentityDocumentType;
+use Modules\Identity\Enums\VerificationStatus;
+use Modules\Identity\Models\IdentityVerificationRecord;
 
 /**
  * @extends Factory<IdentityVerificationRecord>

@@ -3,15 +3,15 @@
 namespace Database\Seeders;
 
 use App\Models\User;
-use App\Modules\Identity\Enums\IdentityDocumentType;
-use App\Modules\Identity\Enums\VerificationStatus;
-use App\Modules\Identity\Models\IdentityVerificationRecord;
-use App\Modules\Identity\Models\PhoneVerificationRecord;
-use App\Modules\Location\Models\Location;
-use App\Modules\User\Enums\UserRole;
-use App\Modules\User\Models\UserProfile;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\Hash;
+use Modules\Identity\Enums\IdentityDocumentType;
+use Modules\Identity\Enums\VerificationStatus;
+use Modules\Identity\Models\IdentityVerificationRecord;
+use Modules\Identity\Models\PhoneVerificationRecord;
+use Modules\Locations\Models\Location;
+use Modules\Users\Enums\UserRole;
+use Modules\Users\Models\UserProfile;
 
 class UserSeeder extends Seeder
 {

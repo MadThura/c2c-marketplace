@@ -3,12 +3,12 @@
 namespace Database\Factories;
 
 use App\Models\User;
-use App\Modules\Identity\Enums\VerificationStatus;
-use App\Modules\User\Enums\UserRole;
-use App\Modules\User\Models\UserProfile;
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Str;
+use Modules\Identity\Enums\VerificationStatus;
+use Modules\Users\Enums\UserRole;
+use Modules\Users\Models\UserProfile;
 
 /**
  * @extends Factory<User>

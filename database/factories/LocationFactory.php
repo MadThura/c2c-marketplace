@@ -2,10 +2,10 @@
 
 namespace Database\Factories;
 
-use App\Modules\Location\Enums\LocationType;
-use App\Modules\Location\Models\Location;
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Illuminate\Support\Str;
+use Modules\Locations\Enums\LocationType;
+use Modules\Locations\Models\Location;
 
 /**
  * @extends Factory<Location>

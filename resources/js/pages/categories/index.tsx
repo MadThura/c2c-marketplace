@@ -1,6 +1,6 @@
 import { Form, Head, Link } from '@inertiajs/react';
 import { useState } from 'react';
-import CategoryController from '@/actions/App/Modules/Category/Http/Controllers/CategoryController';
+import CategoryController from '@/actions/Modules/Categories/Http/Controllers/CategoryController';
 import Heading from '@/components/heading';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';

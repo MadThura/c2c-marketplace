@@ -3,9 +3,9 @@
 namespace Database\Factories;
 
 use App\Models\User;
-use App\Modules\Admin\Enums\ModerationActionType;
-use App\Modules\Admin\Models\ModerationAction;
 use Illuminate\Database\Eloquent\Factories\Factory;
+use Modules\Admin\Enums\ModerationActionType;
+use Modules\Admin\Models\ModerationAction;
 
 /**
  * @extends Factory<ModerationAction>

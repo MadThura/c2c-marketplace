@@ -3,9 +3,9 @@
 namespace Database\Factories;
 
 use App\Models\User;
-use App\Modules\Identity\Enums\VerificationStatus;
-use App\Modules\Identity\Models\PhoneVerificationRecord;
 use Illuminate\Database\Eloquent\Factories\Factory;
+use Modules\Identity\Enums\VerificationStatus;
+use Modules\Identity\Models\PhoneVerificationRecord;
 
 /**
  * @extends Factory<PhoneVerificationRecord>

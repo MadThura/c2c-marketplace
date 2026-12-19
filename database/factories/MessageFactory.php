@@ -3,9 +3,9 @@
 namespace Database\Factories;
 
 use App\Models\User;
-use App\Modules\Conversation\Models\Conversation;
-use App\Modules\Conversation\Models\Message;
 use Illuminate\Database\Eloquent\Factories\Factory;
+use Modules\Conversations\Models\Conversation;
+use Modules\Conversations\Models\Message;
 
 /**
  * @extends Factory<Message>

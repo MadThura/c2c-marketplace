@@ -3,11 +3,11 @@
 namespace Database\Seeders;
 
 use App\Models\User;
-use App\Modules\Conversation\Models\Conversation;
-use App\Modules\Conversation\Models\Message;
-use App\Modules\Listing\Enums\ListingStatus;
-use App\Modules\Listing\Models\Listing;
 use Illuminate\Database\Seeder;
+use Modules\Conversations\Models\Conversation;
+use Modules\Conversations\Models\Message;
+use Modules\Listings\Enums\ListingStatus;
+use Modules\Listings\Models\Listing;
 
 class ConversationSeeder extends Seeder
 {

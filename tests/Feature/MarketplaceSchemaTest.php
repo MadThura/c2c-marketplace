@@ -1,13 +1,13 @@
 <?php
 
 use App\Models\User;
-use App\Modules\Conversation\Models\Conversation;
-use App\Modules\Listing\Enums\ListingStatus;
-use App\Modules\Listing\Models\Listing;
-use App\Modules\Listing\Models\ListingFavorite;
 use Database\Seeders\DatabaseSeeder;
 use Illuminate\Database\QueryException;
 use Illuminate\Support\Facades\Schema;
+use Modules\Conversations\Models\Conversation;
+use Modules\Listings\Enums\ListingStatus;
+use Modules\Listings\Models\Listing;
+use Modules\Listings\Models\ListingFavorite;
 
 test('marketplace tables exist after migration', function () {
     foreach ([

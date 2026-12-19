@@ -3,14 +3,14 @@
 namespace Database\Seeders;
 
 use App\Models\User;
-use App\Modules\Category\Models\Category;
-use App\Modules\Listing\Enums\ListingCondition;
-use App\Modules\Listing\Enums\ListingStatus;
-use App\Modules\Listing\Models\Listing;
-use App\Modules\Listing\Models\ListingImage;
-use App\Modules\Location\Models\Location;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Str;
+use Modules\Categories\Models\Category;
+use Modules\Listings\Enums\ListingCondition;
+use Modules\Listings\Enums\ListingStatus;
+use Modules\Listings\Models\Listing;
+use Modules\Listings\Models\ListingImage;
+use Modules\Locations\Models\Location;
 
 class ListingSeeder extends Seeder
 {

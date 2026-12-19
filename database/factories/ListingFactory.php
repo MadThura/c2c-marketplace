@@ -3,13 +3,13 @@
 namespace Database\Factories;
 
 use App\Models\User;
-use App\Modules\Category\Models\Category;
-use App\Modules\Listing\Enums\ListingCondition;
-use App\Modules\Listing\Enums\ListingStatus;
-use App\Modules\Listing\Models\Listing;
-use App\Modules\Location\Models\Location;
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Illuminate\Support\Str;
+use Modules\Categories\Models\Category;
+use Modules\Listings\Enums\ListingCondition;
+use Modules\Listings\Enums\ListingStatus;
+use Modules\Listings\Models\Listing;
+use Modules\Locations\Models\Location;
 
 /**
  * @extends Factory<Listing>

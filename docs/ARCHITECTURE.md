@@ -4,30 +4,43 @@ Second Market is a modular monolith. Laravel owns HTTP, authentication, queues, 
 
 ## Modular monolith
 
-The application stays in one deployable Laravel codebase. Domain work will live in `app/Modules` so later marketplace features can grow without splitting into networked services.
+The application stays in one deployable Laravel codebase. Domain work lives in `Modules/` so later marketplace features can grow without splitting into networked services.
 
 ```
-app/
-  Modules/
-    Identity/
-    User/
-    Seller/
-    Listing/
-    Category/
-    Location/
-    Conversation/
-    Notification/
-    Review/
-    Report/
-    Admin/
-  Http/
-  Providers/
-  Support/
+Modules/
+  Listings/
+    Actions/
+    DTOs/
+    Enums/
+    Events/
+    Exceptions/
+    Http/
+      Controllers/
+      Requests/
+      Resources/
+    Jobs/
+    Models/
+    Policies/
+    Queries/
+    Services/
+    Providers/
+  Categories/
+  Identity/
+  Users/
+  Sellers/
+  Locations/
+  Conversations/
+  Notifications/
+  Reviews/
+  Reports/
+  Admin/
 ```
 
-Each module will eventually own its models, services, actions, events, listeners, policies, and routes. Repositories and DTOs should be added only when a module actually needs them. Empty placeholder classes are intentionally omitted.
+Every module uses that same folder layout. Existing models, enums, controllers, requests, and policies already sit in those folders. Empty folders are kept with `.gitkeep` until a module needs a class there.
 
-Shared HTTP controllers, middleware, form requests, and resources stay in `app/Http`. Cross-cutting helpers belong in `app/Support`. Composer autoloads `App\Modules\` from `app/Modules/`.
+Each module registers a service provider from `bootstrap/providers.php`. A module loads its own routes from `Http/routes.php` when that file exists. Composer autoloads `Modules\` from `Modules/`.
+
+Shared HTTP controllers, middleware, form requests, and resources stay in `app/Http`. Cross-cutting helpers belong in `app/Support`.
 
 Fortify authentication currently remains in Laravel's default locations. Identity can absorb that wiring later without changing the session-based Inertia flow.
 

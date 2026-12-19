@@ -3,9 +3,9 @@
 namespace Database\Factories;
 
 use App\Models\User;
-use App\Modules\Identity\Enums\VerificationStatus;
-use App\Modules\User\Models\UserProfile;
 use Illuminate\Database\Eloquent\Factories\Factory;
+use Modules\Identity\Enums\VerificationStatus;
+use Modules\Users\Models\UserProfile;
 
 /**
  * @extends Factory<UserProfile>

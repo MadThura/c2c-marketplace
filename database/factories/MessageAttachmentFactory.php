@@ -2,9 +2,9 @@
 
 namespace Database\Factories;
 
-use App\Modules\Conversation\Models\Message;
-use App\Modules\Conversation\Models\MessageAttachment;
 use Illuminate\Database\Eloquent\Factories\Factory;
+use Modules\Conversations\Models\Message;
+use Modules\Conversations\Models\MessageAttachment;
 
 /**
  * @extends Factory<MessageAttachment>

@@ -3,11 +3,11 @@
 namespace Database\Factories;
 
 use App\Models\User;
-use App\Modules\Listing\Models\Listing;
-use App\Modules\Report\Enums\ReportReason;
-use App\Modules\Report\Enums\ReportStatus;
-use App\Modules\Report\Models\ListingReport;
 use Illuminate\Database\Eloquent\Factories\Factory;
+use Modules\Listings\Models\Listing;
+use Modules\Reports\Enums\ReportReason;
+use Modules\Reports\Enums\ReportStatus;
+use Modules\Reports\Models\ListingReport;
 
 /**
  * @extends Factory<ListingReport>

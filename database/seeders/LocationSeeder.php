@@ -2,9 +2,9 @@
 
 namespace Database\Seeders;
 
-use App\Modules\Location\Enums\LocationType;
-use App\Modules\Location\Models\Location;
 use Illuminate\Database\Seeder;
+use Modules\Locations\Enums\LocationType;
+use Modules\Locations\Models\Location;
 
 class LocationSeeder extends Seeder
 {

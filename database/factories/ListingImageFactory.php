@@ -2,9 +2,9 @@
 
 namespace Database\Factories;
 
-use App\Modules\Listing\Models\Listing;
-use App\Modules\Listing\Models\ListingImage;
 use Illuminate\Database\Eloquent\Factories\Factory;
+use Modules\Listings\Models\Listing;
+use Modules\Listings\Models\ListingImage;
 
 /**
  * @extends Factory<ListingImage>

@@ -2,9 +2,9 @@
 
 namespace Database\Factories;
 
-use App\Modules\Category\Models\Category;
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Illuminate\Support\Str;
+use Modules\Categories\Models\Category;
 
 /**
  * @extends Factory<Category>
