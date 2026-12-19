@@ -3,6 +3,9 @@
 namespace Database\Factories;
 
 use App\Models\User;
+use App\Modules\Identity\Enums\VerificationStatus;
+use App\Modules\User\Enums\UserRole;
+use App\Modules\User\Models\UserProfile;
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Str;
@@ -12,14 +15,9 @@ use Illuminate\Support\Str;
  */
 class UserFactory extends Factory
 {
-    /**
-     * The current password being used by the factory.
-     */
     protected static ?string $password;
 
     /**
-     * Define the model's default state.
-     *
      * @return array<string, mixed>
      */
     public function definition(): array
@@ -27,8 +25,10 @@ class UserFactory extends Factory
         return [
             'name' => fake()->name(),
             'email' => fake()->unique()->safeEmail(),
+            'phone' => null,
             'email_verified_at' => now(),
             'password' => static::$password ??= Hash::make('password'),
+            'role' => UserRole::User,
             'remember_token' => Str::random(10),
             'two_factor_secret' => null,
             'two_factor_recovery_codes' => null,
@@ -36,9 +36,6 @@ class UserFactory extends Factory
         ];
     }
 
-    /**
-     * Indicate that the model's email address should be unverified.
-     */
     public function unverified(): static
     {
         return $this->state(fn (array $attributes) => [
@@ -46,9 +43,41 @@ class UserFactory extends Factory
         ]);
     }
 
-    /**
-     * Indicate that the model has two-factor authentication configured.
-     */
+    public function admin(): static
+    {
+        return $this->state(fn (array $attributes) => [
+            'role' => UserRole::Admin,
+        ]);
+    }
+
+    public function verifiedSeller(): static
+    {
+        return $this->afterCreating(function (User $user): void {
+            UserProfile::query()->updateOrCreate(
+                ['user_id' => $user->id],
+                [
+                    'display_name' => $user->name,
+                    'verification_status' => VerificationStatus::Verified,
+                    'phone_verified_at' => now(),
+                ],
+            );
+        });
+    }
+
+    public function unverifiedSeller(): static
+    {
+        return $this->afterCreating(function (User $user): void {
+            UserProfile::query()->updateOrCreate(
+                ['user_id' => $user->id],
+                [
+                    'display_name' => $user->name,
+                    'verification_status' => VerificationStatus::Unverified,
+                    'phone_verified_at' => null,
+                ],
+            );
+        });
+    }
+
     public function withTwoFactor(): static
     {
         return $this->state(fn (array $attributes) => [

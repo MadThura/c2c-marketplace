@@ -1,6 +1,6 @@
 # Architecture
 
-Second Market is a modular monolith. Laravel owns HTTP, authentication, queues, broadcasting, and persistence. React pages are rendered through Inertia.js. The first development stage only establishes this foundation.
+Second Market is a modular monolith. Laravel owns HTTP, authentication, queues, broadcasting, and persistence. React pages are rendered through Inertia.js. The marketplace database schema is in place; marketplace screens are not built yet.
 
 ## Modular monolith
 

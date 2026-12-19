@@ -50,13 +50,23 @@ DB_COLLATION=utf8mb4_unicode_ci
 APP_TIMEZONE=Asia/Yangon
 ```
 
-Run only the framework migrations for now:
+Run migrations and, for local development, the demo seeders:
 
 ```bash
 php artisan migrate
+php artisan migrate:fresh --seed
 ```
 
-These create users, sessions, cache, jobs, and Sanctum token tables. Marketplace tables are not part of this stage.
+`php artisan db:seed` can be re-run for locations, categories, and demo users. Listing, favorite, conversation, and moderation demo rows are intended for a fresh database.
+
+Demo accounts use the password `password`:
+
+- `admin@secondmarket.test`
+- `seller.verified1@secondmarket.test` through `seller.verified5@secondmarket.test`
+- `seller.unverified1@secondmarket.test` through `seller.unverified5@secondmarket.test`
+- `buyer1@secondmarket.test` through `buyer10@secondmarket.test`
+
+Listing images use local placeholders in `public/demo/listings`. Identity demo files use `public/demo/identity/nrc-placeholder.svg`. These are not real product photos or identity documents.
 
 ## Redis setup
 

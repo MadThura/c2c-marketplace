@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Second Market demo listing image">
+  <rect width="800" height="600" fill="#e7efe8"/>
+  <rect x="48" y="48" width="704" height="504" rx="28" fill="#f7faf7" stroke="#2f6b4f" stroke-width="4"/>
+  <text x="400" y="280" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#1f3d30">Second Market</text>
+  <text x="400" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#4d6b5c">Local demo image</text>
+</svg>

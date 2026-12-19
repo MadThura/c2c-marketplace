@@ -1,6 +1,6 @@
 # Second Market
 
-Second Market is a Myanmar nationwide C2C second-hand marketplace. This repository currently contains the application foundation only: Laravel, Inertia, React, authentication scaffolding, and local infrastructure. Marketplace features such as listings, chat, reviews, and payments are not implemented yet.
+Second Market is a Myanmar nationwide C2C second-hand marketplace. The repository includes the Laravel foundation and the marketplace database schema with local demo data. Marketplace pages, payments, and delivery are not implemented.
 
 ## Technology stack
 
