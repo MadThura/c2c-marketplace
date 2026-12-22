@@ -9,6 +9,16 @@ use Modules\Listings\Enums\ListingStatus;
 use Modules\Listings\Models\Listing;
 use Modules\Listings\Models\ListingFavorite;
 
+test('users table includes marketplace and two-factor columns', function () {
+    expect(Schema::hasColumns('users', [
+        'phone',
+        'role',
+        'two_factor_secret',
+        'two_factor_recovery_codes',
+        'two_factor_confirmed_at',
+    ]))->toBeTrue();
+});
+
 test('marketplace tables exist after migration', function () {
     foreach ([
         'locations',

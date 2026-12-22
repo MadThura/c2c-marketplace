@@ -50,6 +50,12 @@ DB_COLLATION=utf8mb4_unicode_ci
 APP_TIMEZONE=Asia/Yangon
 ```
 
+Each table is created by one `create_` migration. Do not add later `add_` migrations for columns that belong on that table. After this merge, rebuild a local database that already ran the old `add_` migrations:
+
+```bash
+php artisan migrate:fresh --seed
+```
+
 Run migrations and, for local development, the demo seeders:
 
 ```bash
